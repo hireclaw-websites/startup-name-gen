@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StartupNameGen - Viral Startup Name Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>StartupNameGen</h1>
+            <p class="tagline">Generate the next billion-dollar startup name</p>
+        </header>
+
+        <main>
+            <section class="generator-section">
+                <div class="categories">
+                    <h2>Select Category</h2>
+                    <div class="category-grid">
+                        <button class="category-btn active" data-category="tech">Tech</button>
+                        <button class="category-btn" data-category="food">Food</button>
+                        <button class="category-btn" data-category="fashion">Fashion</button>
+                        <button class="category-btn" data-category="crypto">Crypto</button>
+                        <button class="category-btn" data-category="ai">AI</button>
+                        <button class="category-btn" data-category="fitness">Fitness</button>
+                    </div>
+                </div>
+
+                <button class="generate-btn" id="generateBtn">
+                    <span class="btn-text">Generate Names</span>
+                    <span class="btn-icon">⚡</span>
+                </button>
+
+                <div class="results-section" id="resultsSection">
+                    <h2>Generated Names</h2>
+                    <div class="results-list" id="resultsList"></div>
+                </div>
+
+                <div class="saved-section" id="savedSection">
+                    <h2>⭐ Saved Names</h2>
+                    <div class="saved-list" id="savedList"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ for future unicorns</p>
+        </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
